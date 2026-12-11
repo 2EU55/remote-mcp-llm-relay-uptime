@@ -70,3 +70,11 @@ claude mcp add --transport http jvlang-relay https://jvlangai.com/mcp
 
 ---
 *Part of the 9-site Jvlang AI Open Relay Audit Matrix · Canonical authority: [https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_remote_mcp&utm_campaign=g1030-20)*
+
+<!-- WAVE48_SNAPSHOT_START -->
+## 2026-12-12 Live Flagship Telemetry Snapshot (356/776 Relays Online · 45.9%)
+
+- **New Flagships Synced**: GPT-6.3 Astra ($8/$40, 1.05M ctx), GPT-6.2 Sol (93 relays), Claude Opus 5.5 (261 relays), Claude Fable 5.2 (136 relays), Gemini 4 Neon/Carbon/Hydrogen/Argon (Argon retires 2026-12-15 -> auto-routes to 2x Carbon), DeepSeek V4 Pro (166 relays), Kimi K3.1 Pro (102), GLM 5.4 (60), MiniMax M4 (52), Qwen4 Max (37).
+- **Zero-Upload Online Tools**: [Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Prompt Cache 10% vs 30% Auditor](https://jvlangai.com/tools/cache-roi-calc?utm_source=github_readme_w48&utm_campaign=g1030-20) · [Live 776-Relay Uptime](https://jvlangai.com/alive?utm_source=github_readme_w48&utm_campaign=g1030-20)
+- **Remote Streamable HTTP MCP**: `https://jvlangai.com/mcp` (read-only, zero key upload) · **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json)
+<!-- WAVE48_SNAPSHOT_END -->
