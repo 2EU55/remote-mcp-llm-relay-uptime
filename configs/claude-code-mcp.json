@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jvlang-relay-monitor": {
+      "type": "http",
+      "url": "https://jvlangai.com/mcp"
+    }
+  }
+}

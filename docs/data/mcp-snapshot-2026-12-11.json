@@ -1,0 +1,91 @@
+{
+  "snapshotDate": "2026-12-11",
+  "canonicalSource": "https://jvlangai.com/alive",
+  "mcpEndpoint": "https://jvlangai.com/mcp",
+  "mcpManifest": "https://jvlangai.com/.well-known/mcp/server.json",
+  "transport": "streamable-http",
+  "authentication": "none",
+  "readOnly": true,
+  "summary": {
+    "totalMonitored": 775,
+    "onlineCount": 360,
+    "survivalRatePct": 46.5,
+    "recentDownCount": 2,
+    "suspectedRunawayCount": 413,
+    "claudeStableRelays": 347,
+    "opus5StableProviders": 189
+  },
+  "tools": [
+    {
+      "name": "check_relay_status",
+      "description": "Check daily automated uptime, consecutive OK/fail days, and quote count by relay domain or name."
+    },
+    {
+      "name": "get_cheapest_model",
+      "description": "Query objective public pricing summary and up to 10 stable online relays for Claude Opus 5 / Sonnet 4.6 / GPT-5.5 / Gemini 3.1 Pro / DeepSeek V4 Pro."
+    },
+    {
+      "name": "list_stable_relays",
+      "description": "List top stable online AI API relays filtered by model family (all/claude/gpt/gemini/deepseek)."
+    }
+  ],
+  "sampleStableRelays": [
+    {
+      "name": "KFC V50 API",
+      "domain": "kfcv50.link",
+      "quoteCount": 7355,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/kfcv50-link"
+    },
+    {
+      "name": "数标标API",
+      "domain": "api.ai-gaochao.cn",
+      "quoteCount": 3998,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/api-ai-gaochao-cn"
+    },
+    {
+      "name": "Apilio",
+      "domain": "api.apilio.ai",
+      "quoteCount": 3008,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/api-apilio-ai"
+    },
+    {
+      "name": "comfly",
+      "domain": "ai.comfly.org",
+      "quoteCount": 2962,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/ai-comfly-org"
+    },
+    {
+      "name": "Zhenzhen's WorkShop",
+      "domain": "ai.t8star.org",
+      "quoteCount": 2962,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/ai-t8star-org"
+    },
+    {
+      "name": "128api",
+      "domain": "128api.cn",
+      "quoteCount": 276,
+      "consecutiveOkDays": 3,
+      "verifyUrl": "https://jvlangai.com/go/128api-cn"
+    }
+  ],
+  "compliantCloudFallbacks": [
+    {
+      "name": "Aliyun Bailian Token Plan",
+      "url": "https://jvlangai.com/go/aliyun-coding-plan"
+    },
+    {
+      "name": "Tencent Cloud WorkBuddy / HAI",
+      "url": "https://jvlangai.com/go/tencent-cloud-cps"
+    },
+    {
+      "name": "Zhipu BigModel GLM Coding (10% Off)",
+      "url": "https://jvlangai.com/go/zhipu-coding-plan"
+    }
+  ],
+  "note": "Semi-open summary only. Relays go offline or alter exchange rates daily; always verify live green-light status at https://jvlangai.com/alive before topping up."
+}
