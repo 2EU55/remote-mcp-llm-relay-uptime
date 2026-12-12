@@ -1,5 +1,9 @@
 # Remote Streamable HTTP MCP for AI API Relay Uptime & Pricing (2026-12-11)
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 > **45-Word Key Finding (2026-12-11)**: Jvlang AI's live read-only Streamable HTTP MCP (`https://jvlangai.com/mcp`) monitors **775 AI API relay providers** daily—only **360 (45.9%)** are stable online while **413** carry 3+ day outage warnings. Relays change rates or vanish daily; always verify today's green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_remote_mcp&utm_campaign=g1030-20) before topping up.
 
 [![Live Pages ZH](https://img.shields.io/badge/Live_Guide-中文版-2563eb)](https://2eu55.github.io/remote-mcp-llm-relay-uptime/)
