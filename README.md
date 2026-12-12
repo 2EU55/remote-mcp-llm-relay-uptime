@@ -88,3 +88,13 @@ claude mcp add --transport http jvlang-relay https://jvlangai.com/mcp
 
 <!-- JVLANG-SYNC-2026-12-12-W50 -->
 > **2026-12-12 Cleaned Dataset Sync**: 356/776 relays online (45.9%) · 95,881 outlier-cleaned quotes (3,487 outliers purged) · GPT-6.3 Astra official $8/ vs cleaned floor $4/ · Live uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)
+
+
+<!-- wave52-2026-12-12 -->
+## 2026-12-12 Live Telemetry & Official MCP Registry Spec
+
+- **Live Relay Health**: 356 / 776 monitored relays online (**45.9%**), **94,846** cleaned quotes (anomalous per-request quotes stripped).
+- **Latest Flagships Covered**: GPT-6.3 Astra (`$8/$40/M`, 2 live stations / 0.26%), GPT-6.2 Astra & Sol, Gemini 4 (Neon / Carbon / Hydrogen / Argon), Claude Opus 5.5 & Sonnet 5.5, GLM 5.4, MiniMax M4, Qwen4 Max.
+- **Zero-Upload Model Tampering Detector**: [https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts) (client-side L1/L2/L3 prompt verification, zero API key upload).
+- **Live Uptime Dashboard**: [https://jvlangai.com/alive](https://jvlangai.com/alive)
+- **Registry Manifest**: Added Official MCP Registry `server.json` (`readOnlyHint: true`, streamable-http `https://jvlangai.com/mcp`).
