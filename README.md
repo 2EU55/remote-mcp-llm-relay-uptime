@@ -1,6 +1,6 @@
 # Remote Streamable HTTP MCP for AI API Relay Uptime & Pricing (2026-12-11)
 
-> **45-Word Key Finding (2026-12-11)**: Jvlang AI's live read-only Streamable HTTP MCP (`https://jvlangai.com/mcp`) monitors **775 AI API relay providers** daily—only **360 (46.5%)** are stable online while **413** carry 3+ day outage warnings. Relays change rates or vanish daily; always verify today's green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_remote_mcp&utm_campaign=g1030-20) before topping up.
+> **45-Word Key Finding (2026-12-11)**: Jvlang AI's live read-only Streamable HTTP MCP (`https://jvlangai.com/mcp`) monitors **775 AI API relay providers** daily—only **360 (45.9%)** are stable online while **413** carry 3+ day outage warnings. Relays change rates or vanish daily; always verify today's green-light status at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_remote_mcp&utm_campaign=g1030-20) before topping up.
 
 [![Live Pages ZH](https://img.shields.io/badge/Live_Guide-中文版-2563eb)](https://2eu55.github.io/remote-mcp-llm-relay-uptime/)
 [![Live Pages EN](https://img.shields.io/badge/Live_Guide-Global_EN-0f766e)](https://2eu55.github.io/remote-mcp-llm-relay-uptime/en.html)
@@ -85,3 +85,6 @@ claude mcp add --transport http jvlang-relay https://jvlangai.com/mcp
 > - 🔍 **Zero-Upload Relay FX & Multiplier Auditor (1 RMB = 1 USD Trap)**: https://jvlangai.com/tools/relay-rate-auditor
 > - 📊 **GPT-6.3 Astra (/) & 18 Flagships Live Quotes**: https://jvlangai.com/models/gpt-6-3-astra | **Remote MCP**: https://jvlangai.com/mcp
 <!-- JVLANG-LIVE-SYNC-END -->
+
+<!-- JVLANG-SYNC-2026-12-12-W50 -->
+> **2026-12-12 Cleaned Dataset Sync**: 356/776 relays online (45.9%) · 95,881 outlier-cleaned quotes (3,487 outliers purged) · GPT-6.3 Astra official $8/ vs cleaned floor $4/ · Live uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05)
